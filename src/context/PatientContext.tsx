@@ -1,28 +1,49 @@
-import React, { createContext, useContext, useState, ReactNode } from 'react';
+import React, { createContext, useContext, useState, useEffect, ReactNode } from 'react';
 import { Patient } from '../types';
-import { PATIENTS as INITIAL_PATIENTS } from '../mockData';
 
 interface PatientContextType {
   patients: Patient[];
-  addPatient: (patient: Patient) => void;
-  updatePatient: (id: string, updates: Partial<Patient>) => void;
+  loading: boolean;
+  addPatient: (patient: Patient) => Promise<void>;
+  updatePatient: (id: string, updates: Partial<Patient>) => Promise<void>;
 }
 
 const PatientContext = createContext<PatientContextType | undefined>(undefined);
 
 export const PatientProvider = ({ children }: { children: ReactNode }) => {
-  const [patients, setPatients] = useState<Patient[]>(INITIAL_PATIENTS);
+  const [patients, setPatients] = useState<Patient[]>([]);
+  const [loading, setLoading] = useState(true);
 
-  const addPatient = (patient: Patient) => {
-    setPatients(prev => [patient, ...prev]);
+  useEffect(() => {
+    fetch('/api/patients')
+      .then(r => r.json())
+      .then((data: Patient[]) => setPatients(data))
+      .catch(() => {})
+      .finally(() => setLoading(false));
+  }, []);
+
+  const addPatient = async (patient: Patient) => {
+    const res = await fetch('/api/patients', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(patient),
+    });
+    const created: Patient = await res.json();
+    setPatients(prev => [created, ...prev]);
   };
 
-  const updatePatient = (id: string, updates: Partial<Patient>) => {
-    setPatients(prev => prev.map(p => p.id === id ? { ...p, ...updates } : p));
+  const updatePatient = async (id: string, updates: Partial<Patient>) => {
+    const res = await fetch(`/api/patients/${id}`, {
+      method: 'PUT',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(updates),
+    });
+    const updated: Patient = await res.json();
+    setPatients(prev => prev.map(p => p.id === id ? updated : p));
   };
 
   return (
-    <PatientContext.Provider value={{ patients, addPatient, updatePatient }}>
+    <PatientContext.Provider value={{ patients, loading, addPatient, updatePatient }}>
       {children}
     </PatientContext.Provider>
   );

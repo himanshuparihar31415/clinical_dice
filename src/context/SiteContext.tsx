@@ -1,25 +1,46 @@
-import React, { createContext, useContext, useState, ReactNode } from 'react';
+import React, { createContext, useContext, useState, useEffect, ReactNode } from 'react';
 import { Site } from '../types';
-import { SITES as INITIAL_SITES } from '../mockData';
 
 interface SiteContextType {
   sites: Site[];
-  addSite: (site: Site) => void;
-  updateSite: (id: string, updates: Partial<Site>) => void;
+  loading: boolean;
+  addSite: (site: Site) => Promise<void>;
+  updateSite: (id: string, updates: Partial<Site>) => Promise<void>;
   getSitesByStudy: (studyId: string) => Site[];
 }
 
 const SiteContext = createContext<SiteContextType | undefined>(undefined);
 
 export const SiteProvider = ({ children }: { children: ReactNode }) => {
-  const [sites, setSites] = useState<Site[]>(INITIAL_SITES);
+  const [sites, setSites] = useState<Site[]>([]);
+  const [loading, setLoading] = useState(true);
 
-  const addSite = (site: Site) => {
-    setSites(prev => [site, ...prev]);
+  useEffect(() => {
+    fetch('/api/sites')
+      .then(r => r.json())
+      .then((data: Site[]) => setSites(data))
+      .catch(() => {})
+      .finally(() => setLoading(false));
+  }, []);
+
+  const addSite = async (site: Site) => {
+    const res = await fetch('/api/sites', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(site),
+    });
+    const created: Site = await res.json();
+    setSites(prev => [created, ...prev]);
   };
 
-  const updateSite = (id: string, updates: Partial<Site>) => {
-    setSites(prev => prev.map(s => s.id === id ? { ...s, ...updates } : s));
+  const updateSite = async (id: string, updates: Partial<Site>) => {
+    const res = await fetch(`/api/sites/${id}`, {
+      method: 'PUT',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(updates),
+    });
+    const updated: Site = await res.json();
+    setSites(prev => prev.map(s => s.id === id ? updated : s));
   };
 
   const getSitesByStudy = (studyId: string) => {
@@ -27,7 +48,7 @@ export const SiteProvider = ({ children }: { children: ReactNode }) => {
   };
 
   return (
-    <SiteContext.Provider value={{ sites, addSite, updateSite, getSitesByStudy }}>
+    <SiteContext.Provider value={{ sites, loading, addSite, updateSite, getSitesByStudy }}>
       {children}
     </SiteContext.Provider>
   );

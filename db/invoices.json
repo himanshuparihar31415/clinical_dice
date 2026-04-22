@@ -1,0 +1,14 @@
+[
+  { "id": "INV-2024-001", "studyId": "CRO-2024-ONK-001", "siteId": "SITE-001", "vendor": "LabCorp", "amount": 15400, "status": "Paid", "dueDate": "2024-09-15" },
+  { "id": "INV-2024-002", "studyId": "CRO-2024-CNS-003", "siteId": "SITE-005", "vendor": "CRA Solutions", "amount": 8200, "status": "Pending", "dueDate": "2024-11-05" },
+  { "id": "INV-2024-003", "studyId": "CRO-2024-ONK-001", "siteId": "SITE-002", "vendor": "BioAnalytix UK", "amount": 11750, "status": "Paid", "dueDate": "2024-10-01" },
+  { "id": "INV-2024-004", "studyId": "CRO-2024-CRD-002", "siteId": "SITE-003", "vendor": "EuroClinical GmbH", "amount": 6900, "status": "Pending", "dueDate": "2024-11-20" },
+  { "id": "INV-2024-005", "studyId": "CRO-2024-INF-008", "siteId": "SITE-009", "vendor": "Global Trials Ltd", "amount": 22300, "status": "Overdue", "dueDate": "2024-09-30" },
+  { "id": "INV-2024-006", "studyId": "CRO-2025-CRD-010", "siteId": "SITE-010", "vendor": "Cardio Research Inc.", "amount": 18500, "status": "Paid", "dueDate": "2024-08-15" },
+  { "id": "INV-2024-007", "studyId": "CRO-2025-ONK-013", "siteId": "SITE-012", "vendor": "Institut Curie Services", "amount": 9400, "status": "Pending", "dueDate": "2024-12-01" },
+  { "id": "INV-2024-008", "studyId": "CRO-2025-CNS-015", "siteId": "SITE-014", "vendor": "Swiss Neuro Institute", "amount": 14200, "status": "Paid", "dueDate": "2024-10-10" },
+  { "id": "INV-2024-009", "studyId": "CRO-2024-ONK-005", "siteId": "SITE-008", "vendor": "MSK Research Services", "amount": 7600, "status": "Draft", "dueDate": "2024-12-15" },
+  { "id": "INV-2024-010", "studyId": "CRO-2024-INF-008", "siteId": "SITE-016", "vendor": "LatinBio CRO", "amount": 11100, "status": "Overdue", "dueDate": "2024-10-01" },
+  { "id": "INV-2024-011", "studyId": "CRO-2025-CRD-010", "siteId": "SITE-011", "vendor": "Karolinska Biomedical", "amount": 13300, "status": "Paid", "dueDate": "2024-09-20" },
+  { "id": "INV-2024-012", "studyId": "CRO-2024-CNS-003", "siteId": "SITE-006", "vendor": "BrainClinics Brazil", "amount": 5800, "status": "Pending", "dueDate": "2024-11-30" }
+]

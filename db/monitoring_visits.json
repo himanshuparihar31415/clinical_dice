@@ -1,0 +1,17 @@
+[
+  { "id": "VIS-001", "studyId": "CRO-2024-ONK-001", "siteId": "SITE-001", "craName": "Dwight Schrute", "visitType": "Routine", "visitDate": "2024-10-15", "status": "Final", "findingsCount": 3 },
+  { "id": "VIS-002", "studyId": "CRO-2024-CNS-003", "siteId": "SITE-005", "craName": "Charlie Huang", "visitType": "Remote", "visitDate": "2024-10-05", "status": "Pending Review", "findingsCount": 1 },
+  { "id": "VIS-003", "studyId": "CRO-2024-ONK-001", "siteId": "SITE-002", "craName": "Amanda Price", "visitType": "Routine", "visitDate": "2024-10-20", "status": "Final", "findingsCount": 2 },
+  { "id": "VIS-004", "studyId": "CRO-2024-CRD-002", "siteId": "SITE-003", "craName": "Dwight Schrute", "visitType": "Site Initiation", "visitDate": "2024-04-15", "status": "Final", "findingsCount": 0 },
+  { "id": "VIS-005", "studyId": "CRO-2025-CRD-010", "siteId": "SITE-010", "craName": "Lisa Park", "visitType": "Routine", "visitDate": "2024-10-18", "status": "Final", "findingsCount": 4 },
+  { "id": "VIS-006", "studyId": "CRO-2025-CRD-010", "siteId": "SITE-011", "craName": "Erik Svensson", "visitType": "Remote", "visitDate": "2024-10-01", "status": "Pending Review", "findingsCount": 2 },
+  { "id": "VIS-007", "studyId": "CRO-2025-ONK-013", "siteId": "SITE-012", "craName": "Marie Bonnet", "visitType": "Routine", "visitDate": "2024-09-25", "status": "Final", "findingsCount": 1 },
+  { "id": "VIS-008", "studyId": "CRO-2025-ONK-013", "siteId": "SITE-013", "craName": "Amanda Price", "visitType": "Routine", "visitDate": "2024-10-03", "status": "Final", "findingsCount": 3 },
+  { "id": "VIS-009", "studyId": "CRO-2025-CNS-015", "siteId": "SITE-014", "craName": "Charlie Huang", "visitType": "Routine", "visitDate": "2024-10-14", "status": "Draft", "findingsCount": 5 },
+  { "id": "VIS-010", "studyId": "CRO-2024-INF-008", "siteId": "SITE-009", "craName": "Dwight Schrute", "visitType": "Routine", "visitDate": "2024-10-08", "status": "Final", "findingsCount": 0 },
+  { "id": "VIS-011", "studyId": "CRO-2024-INF-008", "siteId": "SITE-016", "craName": "Lisa Park", "visitType": "Remote", "visitDate": "2024-09-30", "status": "Pending Review", "findingsCount": 2 },
+  { "id": "VIS-012", "studyId": "CRO-2024-ONK-005", "siteId": "SITE-008", "craName": "Marie Bonnet", "visitType": "Routine", "visitDate": "2024-10-12", "status": "Final", "findingsCount": 1 },
+  { "id": "VIS-013", "studyId": "CRO-2025-ONK-009", "siteId": "SITE-017", "craName": "Erik Svensson", "visitType": "Site Initiation", "visitDate": "2025-01-12", "status": "Final", "findingsCount": 0 },
+  { "id": "VIS-014", "studyId": "CRO-2024-CRD-002", "siteId": "SITE-004", "craName": "Amanda Price", "visitType": "Site Qualification", "visitDate": "2024-02-20", "status": "Final", "findingsCount": 0 },
+  { "id": "VIS-015", "studyId": "CRO-2025-INF-012", "siteId": "SITE-018", "craName": "Charlie Huang", "visitType": "Site Initiation", "visitDate": "2024-11-20", "status": "Scheduled", "findingsCount": 0 }
+]

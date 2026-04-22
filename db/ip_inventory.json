@@ -1,0 +1,14 @@
+[
+  { "id": "KIT-9024", "studyId": "CRO-2024-ONK-001", "kitType": "OncoBlast-Z (Vial)", "batchNumber": "B-12345", "location": "Central Depo", "status": "Available", "expiryDate": "2025-06-30" },
+  { "id": "KIT-9025", "studyId": "CRO-2024-CRD-002", "kitType": "HeartFlow-2 (Tab)", "batchNumber": "B-67890", "location": "SITE-003", "status": "Shipped", "expiryDate": "2025-12-31" },
+  { "id": "KIT-9026", "studyId": "CRO-2024-ONK-001", "kitType": "OncoBlast-Z (Vial)", "batchNumber": "B-12346", "location": "SITE-001", "status": "Assigned", "expiryDate": "2025-06-30" },
+  { "id": "KIT-9027", "studyId": "CRO-2024-ONK-001", "kitType": "OncoBlast-Z (Vial)", "batchNumber": "B-12347", "location": "SITE-002", "status": "Assigned", "expiryDate": "2025-06-30" },
+  { "id": "KIT-9028", "studyId": "CRO-2024-CNS-003", "kitType": "DEF-101 (Capsule)", "batchNumber": "C-44001", "location": "SITE-005", "status": "Assigned", "expiryDate": "2025-09-15" },
+  { "id": "KIT-9029", "studyId": "CRO-2024-CNS-003", "kitType": "DEF-101 (Capsule)", "batchNumber": "C-44002", "location": "SITE-006", "status": "Assigned", "expiryDate": "2025-09-15" },
+  { "id": "KIT-9030", "studyId": "CRO-2024-INF-008", "kitType": "ViroShield-3 (Vial)", "batchNumber": "V-77001", "location": "Central Depo", "status": "Available", "expiryDate": "2026-03-31" },
+  { "id": "KIT-9031", "studyId": "CRO-2024-INF-008", "kitType": "ViroShield-3 (Vial)", "batchNumber": "V-77002", "location": "SITE-009", "status": "Shipped", "expiryDate": "2026-03-31" },
+  { "id": "KIT-9032", "studyId": "CRO-2025-CRD-010", "kitType": "CardioMax-S (Tablet)", "batchNumber": "D-55012", "location": "Central Depo", "status": "Available", "expiryDate": "2026-12-31" },
+  { "id": "KIT-9033", "studyId": "CRO-2025-ONK-013", "kitType": "PaxoTax-C (Infusion)", "batchNumber": "P-22100", "location": "SITE-012", "status": "Assigned", "expiryDate": "2025-11-30" },
+  { "id": "KIT-9034", "studyId": "CRO-2024-CRD-006", "kitType": "JKL-007 (Tablet)", "batchNumber": "J-33099", "location": "SITE-019", "status": "Quarantined", "expiryDate": "2025-04-20" },
+  { "id": "KIT-9035", "studyId": "CRO-2025-CNS-015", "kitType": "ZAP-300 (Tablet)", "batchNumber": "Z-88201", "location": "SITE-014", "status": "Assigned", "expiryDate": "2026-06-30" }
+]
