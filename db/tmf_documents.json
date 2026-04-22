@@ -1,0 +1,17 @@
+[
+  { "id": "DOC-001", "zone": "Trial Management", "title": "Study Protocol v3.0", "version": "3.0", "status": "Final", "uploadDate": "2024-01-10", "uploadedBy": "Alice Johnson" },
+  { "id": "DOC-002", "zone": "Regulatory", "title": "FDA Approval Letter", "version": "1.0", "status": "Final", "uploadDate": "2023-11-20", "uploadedBy": "Bob Smith" },
+  { "id": "DOC-003", "zone": "Site Management", "title": "Site Initiation Report - SITE-001", "version": "1.0", "status": "Final", "uploadDate": "2024-02-15", "uploadedBy": "Charlie Huang" },
+  { "id": "DOC-004", "zone": "IRB/IEC", "title": "IRB Annual Renewal", "version": "2.0", "status": "Missing", "uploadDate": "2024-01-01", "expiry": "2024-11-01" },
+  { "id": "DOC-005", "zone": "Trial Management", "title": "Study Protocol v3.1 (Amendment)", "version": "3.1", "status": "Final", "uploadDate": "2024-05-20", "uploadedBy": "Alice Johnson" },
+  { "id": "DOC-006", "zone": "Regulatory", "title": "EMA Scientific Advice Letter", "version": "1.0", "status": "Final", "uploadDate": "2023-09-05", "uploadedBy": "Bob Smith" },
+  { "id": "DOC-007", "zone": "Safety", "title": "DSUR Annual Safety Report 2023", "version": "1.0", "status": "Final", "uploadDate": "2024-03-01", "uploadedBy": "Alice Johnson" },
+  { "id": "DOC-008", "zone": "Site Management", "title": "Site Initiation Report - SITE-005", "version": "1.0", "status": "Final", "uploadDate": "2023-01-20", "uploadedBy": "Charlie Huang" },
+  { "id": "DOC-009", "zone": "IP & Trial Supplies", "title": "IP Shipping Records Q1 2024", "version": "1.0", "status": "Final", "uploadDate": "2024-04-15", "uploadedBy": "Lisa Park" },
+  { "id": "DOC-010", "zone": "Central Lab", "title": "Central Laboratory Manual v2.0", "version": "2.0", "status": "Final", "uploadDate": "2023-12-10", "uploadedBy": "Bob Smith" },
+  { "id": "DOC-011", "zone": "Regulatory", "title": "IND Application - CRO-2024-INF-008", "version": "1.0", "status": "Final", "uploadDate": "2024-04-01", "uploadedBy": "Alice Johnson" },
+  { "id": "DOC-012", "zone": "Trial Management", "title": "Data Management Plan v1.2", "version": "1.2", "status": "Final", "uploadDate": "2024-06-18", "uploadedBy": "Bob Smith" },
+  { "id": "DOC-013", "zone": "IRB/IEC", "title": "IRB Approval - SITE-010", "version": "1.0", "status": "Final", "uploadDate": "2023-06-15", "uploadedBy": "Charlie Huang", "expiry": "2025-06-15" },
+  { "id": "DOC-014", "zone": "Safety", "title": "Serious Adverse Event Report AE-002", "version": "2.0", "status": "Final", "uploadDate": "2024-07-01", "uploadedBy": "Alice Johnson" },
+  { "id": "DOC-015", "zone": "Site Management", "title": "Close-out Report - SITE-020", "version": "1.0", "status": "Draft", "uploadDate": "2025-01-05", "uploadedBy": "Lisa Park" }
+]

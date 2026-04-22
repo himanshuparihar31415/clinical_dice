@@ -1,33 +1,56 @@
-import React, { createContext, useContext, useState, ReactNode } from 'react';
+import React, { createContext, useContext, useState, useEffect, ReactNode } from 'react';
 import { Study } from '../types';
-import { STUDIES as INITIAL_STUDIES } from '../mockData';
 
 interface StudyContextType {
   studies: Study[];
-  addStudy: (study: Study) => void;
-  updateStudy: (id: string, updates: Partial<Study>) => void;
-  incrementEnrollment: (id: string) => void;
+  loading: boolean;
+  addStudy: (study: Study) => Promise<void>;
+  updateStudy: (id: string, updates: Partial<Study>) => Promise<void>;
+  incrementEnrollment: (id: string) => Promise<void>;
 }
 
 const StudyContext = createContext<StudyContextType | undefined>(undefined);
 
 export const StudyProvider = ({ children }: { children: ReactNode }) => {
-  const [studies, setStudies] = useState<Study[]>(INITIAL_STUDIES);
+  const [studies, setStudies] = useState<Study[]>([]);
+  const [loading, setLoading] = useState(true);
 
-  const addStudy = (study: Study) => {
-    setStudies(prev => [study, ...prev]);
+  useEffect(() => {
+    fetch('/api/studies')
+      .then(r => r.json())
+      .then((data: Study[]) => setStudies(data))
+      .catch(() => {})
+      .finally(() => setLoading(false));
+  }, []);
+
+  const addStudy = async (study: Study) => {
+    const res = await fetch('/api/studies', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(study),
+    });
+    const created: Study = await res.json();
+    setStudies(prev => [created, ...prev]);
   };
 
-  const updateStudy = (id: string, updates: Partial<Study>) => {
-    setStudies(prev => prev.map(s => s.id === id ? { ...s, ...updates } : s));
+  const updateStudy = async (id: string, updates: Partial<Study>) => {
+    const res = await fetch(`/api/studies/${id}`, {
+      method: 'PUT',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(updates),
+    });
+    const updated: Study = await res.json();
+    setStudies(prev => prev.map(s => s.id === id ? updated : s));
   };
 
-  const incrementEnrollment = (id: string) => {
-    setStudies(prev => prev.map(s => s.id === id ? { ...s, enrolled: s.enrolled + 1 } : s));
+  const incrementEnrollment = async (id: string) => {
+    const study = studies.find(s => s.id === id);
+    if (!study) return;
+    await updateStudy(id, { enrolled: study.enrolled + 1 });
   };
 
   return (
-    <StudyContext.Provider value={{ studies, addStudy, updateStudy, incrementEnrollment }}>
+    <StudyContext.Provider value={{ studies, loading, addStudy, updateStudy, incrementEnrollment }}>
       {children}
     </StudyContext.Provider>
   );

@@ -1,0 +1,12 @@
+[
+  { "id": "USR-001", "name": "Alice Johnson", "role": "Admin", "email": "a.johnson@cro.com", "region": "Global", "lastLogin": "2024-10-21 09:12", "status": "Active" },
+  { "id": "USR-002", "name": "Michael Scott", "role": "Sponsor", "email": "m.scott@biogenix.com", "region": "NA", "lastLogin": "2024-10-20 14:30", "status": "Active" },
+  { "id": "USR-003", "name": "Dwight Schrute", "role": "CRA", "email": "d.schrute@cro.com", "region": "EMEA", "lastLogin": "2024-10-21 08:45", "status": "Active" },
+  { "id": "USR-004", "name": "Charlie Huang", "role": "CRA", "email": "c.huang@cro.com", "region": "APAC", "lastLogin": "2024-10-20 11:00", "status": "Active" },
+  { "id": "USR-005", "name": "Lisa Park", "role": "Data Manager", "email": "l.park@cro.com", "region": "NA", "lastLogin": "2024-10-21 07:55", "status": "Active" },
+  { "id": "USR-006", "name": "Marie Bonnet", "role": "CRA", "email": "m.bonnet@cro.com", "region": "EMEA", "lastLogin": "2024-10-19 16:40", "status": "Active" },
+  { "id": "USR-007", "name": "Erik Svensson", "role": "CRA", "email": "e.svensson@cro.com", "region": "EMEA", "lastLogin": "2024-10-18 10:20", "status": "Active" },
+  { "id": "USR-008", "name": "Amanda Price", "role": "Biostatistician", "email": "a.price@cro.com", "region": "NA", "lastLogin": "2024-10-21 09:45", "status": "Active" },
+  { "id": "USR-009", "name": "Dr. Anjali Rao", "role": "Site Staff", "email": "a.rao@tatamemorial.in", "region": "APAC", "lastLogin": "2024-10-15 14:00", "status": "Active" },
+  { "id": "USR-010", "name": "Robert Chan", "role": "Sponsor", "email": "r.chan@neurolife.com", "region": "NA", "lastLogin": "2024-10-10 09:00", "status": "Inactive" }
+]
